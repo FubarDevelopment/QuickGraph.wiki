@@ -2,7 +2,7 @@ The `DataSetGraph` is a directed graph of a `DataSet` schema, where each table i
 
 * Requires `QuickGraph.Data`
 
-# Creating the {{DataSetGraph}}
+# Creating the `DataSetGraph`
 
 You can create the graph from any `DataSet` by using the `ToGraph` extension method.
 
