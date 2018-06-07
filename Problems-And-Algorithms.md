@@ -4,7 +4,7 @@ The interested reader is encouraged to get back to his favorite graph theory boo
 
 * [[Topological Sort]]
 * [[Strongly Connected Components]]
-* [Shortest Path]]
+* [[Shortest Path]]
 * [[Ranked Shortest Path]]
 * [[Maximum Flow]]
-* [[Minimum Spanning Tree]
+* [[Minimum Spanning Tree]]
