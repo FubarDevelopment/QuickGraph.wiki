@@ -29,7 +29,7 @@
   * [[Mutating Graphs]]
 * [[Algorithms]]
   * [[Depth First Search Example]]
-  * [[Dijkstra Shortest Distance Example]]
+  * [[Dijkstra Shortest Path Distance Example]]
   * [[Problems And Algorithms]]
     * [[Topological Sort]]
     * [[Strongly Connected Components]]
