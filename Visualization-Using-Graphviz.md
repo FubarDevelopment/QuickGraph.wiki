@@ -19,7 +19,7 @@ string output = graphviz.Generate(new FileDotEngine(), "graph");
 
 QuickGraph sends the generated `dot` code to a 'dot engine' interface which is supposed to do the rest of the work. This is where you can plugin and add any additional steps. QuickGraph provides a simple rendering engine that writes the dot file to disk :)
 
-```
+```cd
 public interface IDotEngine
 {
     // renders the dot code and returns the name of the generated file
