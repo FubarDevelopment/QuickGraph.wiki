@@ -4,7 +4,8 @@
 
 *QuickGraph* provides _generic_ directed/undirected graph datastructures and algorithms for .NET. QuickGraph comes with algorithms such as depth first seach, breath first search, A* search, shortest path, k-shortest path, maximum flow, minimum spanning tree, least common ancestors, etc... QuickGraph supports [MSAGL], [GLEE], and [Graphviz] to render the graphs, serialization to [GraphML], etc...
 
-* **QuickGraph** is a portable library, i.e. supports .Net 4.0, Silverlight 4.0, Windows Phone 7, XBox 360 and Windows 8 Metro apps. QuickGraph is annotated with [url:Code Contracts|http://research.microsoft.com/contracts].
+* **QuickGraph** is a portable library, i.e. supports .NET 4.6.1, and (partially) .NET Standard 1.3/2.0. QuickGraph is annotated with [Code Contracts](http://research.microsoft.com/contracts).
+
 * Other projects using QuickGraph
   * [Reflector.Graph Addin](http://reflectoraddins.codeplex.com/)
   * [Graph#, layout algorithms](http://graphsharp.codeplex.com/)
