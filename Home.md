@@ -1,4 +1,4 @@
-[image:quickgraph.banner.png]
+![Banner](https://raw.githubusercontent.com/FubarDevelopment/QuickGraph/master/docs/images/Home_quickgraph.banner.png)
 
 # QuickGraph 3.6: Generic Graph Data Structures and Algorithms for .NET.
 
