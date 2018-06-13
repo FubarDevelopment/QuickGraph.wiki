@@ -28,7 +28,7 @@ using(var xreader = XmlReader.Create(...))
 
 # Serializing Custom Fields
 
-The serializer supports the {{XmlAttributeAttribute}} attribute on public properties of the vertex, edge and graph types. These properties will be declared and serialized in the GraphML stream. The supported property types are `bool`, `int`, `long`, `float`, `double` and `string`. 
+The serializer supports the [XmlAttributeAttribute](https://docs.microsoft.com/dotnet/api/system.xml.serialization.xmlattributeattribute) attribute on public properties of the vertex, edge and graph types. These properties will be declared and serialized in the GraphML stream. The supported property types are `bool`, `int`, `long`, `float`, `double` and `string`. 
 
 ```cs
 class IntEdge : Edge<int> {
